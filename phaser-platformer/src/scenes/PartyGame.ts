@@ -10,9 +10,9 @@ import {
 import { TileMarker } from '../graphics';
 import {
   HypnotistCharacter,
-  NormalCharacter,
   Player,
   TimeReverserCharacter,
+  TimeSlowerCharacter,
 } from '../sprites';
 
 export class PartyGame extends Phaser.Scene {
@@ -20,7 +20,7 @@ export class PartyGame extends Phaser.Scene {
   private characters: Player[] = [];
   private timeReverser!: TimeReverserCharacter;
   private hypnotist!: HypnotistCharacter;
-  private normalChar!: NormalCharacter;
+  private timeSlower!: TimeSlowerCharacter;
   private activeCharacterIndex = 0;
   private spikeGroup!: Phaser.Physics.Arcade.StaticGroup;
   private tileMarker!: Phaser.GameObjects.Graphics;
@@ -67,18 +67,18 @@ export class PartyGame extends Phaser.Scene {
       spawnY,
       key.spritesheet.player,
     );
-    this.normalChar = new NormalCharacter(
+    this.timeSlower = new TimeSlowerCharacter(
       this,
       spawnX + 80,
       spawnY,
       key.spritesheet.player,
     );
 
-    this.characters = [this.timeReverser, this.hypnotist, this.normalChar];
+    this.characters = [this.timeReverser, this.hypnotist, this.timeSlower];
 
     // Enable hypnosis - hypnotist can control the other two
     this.hypnotist.addHypnotizedCharacter(this.timeReverser);
-    this.hypnotist.addHypnotizedCharacter(this.normalChar);
+    this.hypnotist.addHypnotizedCharacter(this.timeSlower);
 
     // Set collision for ground
     this.groundLayer.setCollisionByProperty({ collides: true });
@@ -153,8 +153,8 @@ export class PartyGame extends Phaser.Scene {
 
   private getHelpMessage(): string {
     const activeChar = this.characters[this.activeCharacterIndex];
-    let charName = 'Normal';
-    let ability = 'No special ability';
+    let charName = 'Time Slower';
+    let ability = 'Press Q to slow time for 1.5s (3s cooldown)';
 
     if (activeChar === this.timeReverser) {
       charName = 'Time Reverser';
@@ -162,6 +162,9 @@ export class PartyGame extends Phaser.Scene {
     } else if (activeChar === this.hypnotist) {
       charName = 'Hypnotist';
       ability = 'Press R to make others follow with 800ms delay';
+    } else if (activeChar === this.timeSlower) {
+      charName = 'Time Slower';
+      ability = 'Press Q to slow time for 1.5s (3s cooldown)';
     }
 
     return `TAB: Switch Character | WASD/Arrows: Move | Space: Jump

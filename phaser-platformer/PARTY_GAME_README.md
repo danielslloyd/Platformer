@@ -22,10 +22,12 @@ This game is based on the open-source [phaser-platformer](https://github.com/rem
 - **Mechanic**: When active, other characters mirror the hypnotist's movements with an 800ms delay
 - **Use Case**: Synchronize all characters' movements to navigate complex sequences
 
-### 3. Normal Character (Green Character)
+### 3. Time Slower (Yellow/Gold Character)
 
-- **Ability**: None - standard platformer controls
-- **Use Case**: Basic platforming without special mechanics
+- **Ability**: Slow down time for everything in the game
+- **Key**: Press `Q` to activate time slow
+- **Mechanic**: Slows time to 30% speed for 1.5 seconds with a 3-second cooldown
+- **Use Case**: Navigate through fast-moving obstacles, make precise jumps, or give yourself more time to react
 
 ## Controls
 
@@ -36,6 +38,7 @@ This game is based on the open-source [phaser-platformer](https://github.com/rem
 - **Tab**: Switch between characters
 - **E**: Time Reverser ability (when that character is active)
 - **R**: Hypnotist ability (when that character is active)
+- **Q**: Time Slower ability (when that character is active)
 
 ### Objective
 
@@ -57,6 +60,14 @@ Get all three characters to the green goal area on the right side of the map. If
 - Replays movements with 800ms delay to other characters
 - Visual feedback shows when hypnosis is active
 
+### Time Slower Implementation
+
+- Slows physics time scale to 30% for 1.5 seconds
+- Affects all game objects including enemies and obstacles
+- 3-second cooldown prevents ability spam
+- Visual feedback with pulsing yellow rings and overlay
+- Time-adjusted duration calculation for smooth activation/deactivation
+
 ### Architecture
 
 Built with:
@@ -74,7 +85,7 @@ src/
 │   ├── Player.ts                  # Base player class
 │   ├── TimeReverserCharacter.ts   # Time reversal ability
 │   ├── HypnotistCharacter.ts      # Hypnosis ability
-│   └── NormalCharacter.ts         # Standard character
+│   └── NormalCharacter.ts         # Time slower ability (TimeSlowerCharacter)
 ├── scenes/
 │   ├── Boot.ts                    # Asset loading
 │   ├── Main.tsx                   # Original single-player scene
@@ -116,7 +127,8 @@ The game is designed around timing-based challenges that would be difficult or i
 
 1. **Swinging Obstacles**: Use Time Reverser to dodge when timing is off
 2. **Sequential Puzzles**: Use Hypnotist to synchronize all characters
-3. **Complex Navigation**: Switch between characters to navigate each through dangerous sections
+3. **Fast-Moving Hazards**: Use Time Slower to make precise movements through rapid obstacles
+4. **Complex Navigation**: Switch between characters to navigate each through dangerous sections
 
 All three characters must survive, creating a puzzle element where you must plan routes for all characters, not just one.
 
@@ -125,10 +137,11 @@ All three characters must survive, creating a puzzle element where you must plan
 Potential improvements:
 
 - Custom levels with moving platforms and swinging obstacles
-- More character abilities (slow time, teleport swap, etc.)
+- More character abilities (teleport swap, create platforms, shield, etc.)
 - Checkpoint system for long levels
 - Visual trails showing time reversal and hypnosis paths
 - Score based on time and ability usage
+- Ability upgrade system
 
 ## Credits
 

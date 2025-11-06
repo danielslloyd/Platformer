@@ -1,4 +1,4 @@
 export * from './HypnotistCharacter';
-export * from './NormalCharacter';
+export { NormalCharacter, TimeSlowerCharacter } from './NormalCharacter';
 export * from './Player';
 export * from './TimeReverserCharacter';
