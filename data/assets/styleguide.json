@@ -1,0 +1,36 @@
+{
+  "global": {
+    "style": "16-bit era pixel art in the spirit of Pitfall: The Mayan Adventure — lush, painterly layered backgrounds, chunky readable silhouettes, warm cinematic lighting",
+    "rules": [
+      "transparent background for sprites, tiles, and decor (opaque only for parallax/sky)",
+      "tiles must be seamlessly tileable horizontally and vertically unless tagged 'platform' (then only horizontally)",
+      "strong 1-2px dark outline on gameplay-relevant objects so they read against busy backgrounds",
+      "no text, no watermarks, no photorealism",
+      "light source: warm, upper-left",
+      "keep silhouettes readable at 100% game scale — avoid fine noise"
+    ],
+    "sizes": { "tile": [32, 32], "npc": [32, 48], "decor": "as specified", "parallaxStrip": "512-680 wide, tileable horizontally" }
+  },
+  "eras": {
+    "neolithic": {
+      "palette": ["#6d5236 earth brown", "#7ca24a grass green", "#8c8478 cliff grey", "#a98f56 thatch straw", "#e8b86d dusk amber", "#2b3a67 dusk blue"],
+      "mood": "dusk in a river valley; smoke, thatch, standing stones, worn hide and wood textures",
+      "motifs": ["thatched round huts", "standing stones", "hide ropes", "flint and greenstone tools", "campfires", "woven baskets"]
+    },
+    "sumer": {
+      "palette": ["#c9ab74 clay street", "#b8865c mud-brick", "#c94f2e awning red", "#3e7c8a awning teal", "#efe3b8 linen cream", "#7ec6e8 hazy sky blue"],
+      "mood": "bright dusty midday in a crowded river-city bazaar; mud-brick, striped awnings, date palms, ziggurat looming",
+      "motifs": ["mud-brick walls", "striped market awnings", "clay pots and reed baskets", "cylinder seals", "cuneiform tablets", "ziggurat steps", "date palms"]
+    },
+    "egypt": {
+      "palette": ["#e0c58a limestone", "#c9a15c desert sand", "#2a6b8f nile blue", "#c9b23a gold", "#3a7a4c papyrus green"],
+      "mood": "planned but not yet built — Nile banks, whitewashed limestone, papyrus marshes",
+      "motifs": ["papyrus", "obelisks", "reed boats", "hieroglyph borders", "shaduf irrigation"]
+    },
+    "hittite": {
+      "palette": ["#8f8a80 anatolian stone", "#6b7f5a highland scrub", "#a34a2e iron rust", "#d9cfae wool"],
+      "mood": "planned but not yet built — rocky Anatolian highlands, cyclopean stone gates",
+      "motifs": ["lion gates", "cyclopean masonry", "war chariots", "iron forges"]
+    }
+  }
+}

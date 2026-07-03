@@ -1,0 +1,132 @@
+{
+  "era": "neolithic",
+  "quizzes": {
+    "elder": {
+      "title": "The Elder's Teaching",
+      "intro": "“Sit, traveler. Before you climb our cliffs, show me you understand how our world changed — why we no longer wander as our grandmothers did.”",
+      "grants": "rope_climb",
+      "passScore": 3,
+      "rewardText": "“Good. Watch my hands — over, under, pull tight. Now you can braid and climb a rope as we do.”",
+      "questions": [
+        {
+          "q": "What was the biggest change of the Neolithic Revolution?",
+          "choices": [
+            "People began farming and settling in villages instead of only hunting and gathering",
+            "People invented writing",
+            "People learned to use fire for the first time",
+            "People began building castles"
+          ],
+          "answer": 0,
+          "explain": "The Neolithic Revolution (starting around 10,000 BCE) is when humans began growing crops and raising animals, which let them settle in one place year-round.",
+          "difficulty": 1
+        },
+        {
+          "q": "Which of these were among the first crops people farmed in the Fertile Crescent?",
+          "choices": ["Potatoes and tomatoes", "Wheat and barley", "Rice and soybeans", "Corn and squash"],
+          "answer": 1,
+          "explain": "Wheat and barley grew wild in the Fertile Crescent and were among the very first domesticated crops. Potatoes, corn, and tomatoes come from the Americas!",
+          "difficulty": 2
+        },
+        {
+          "q": "Which animal was domesticated FIRST — long before farming began?",
+          "choices": ["The horse", "The chicken", "The dog", "The cat"],
+          "answer": 2,
+          "explain": "Dogs were domesticated from wolves by hunter-gatherers, at least 15,000 years ago — thousands of years before the first farms.",
+          "difficulty": 2
+        },
+        {
+          "q": "Why did settling down let villages grow much larger than wandering bands?",
+          "choices": [
+            "Villages had stronger warriors",
+            "Farming could feed more people from the same land, and food could be stored",
+            "Wild animals avoided villages",
+            "Wandering was against the law"
+          ],
+          "answer": 1,
+          "explain": "A farmed field feeds far more people than the same land used for hunting, and stored grain carried villages through winters and bad years.",
+          "difficulty": 3
+        }
+      ]
+    },
+    "toolmaker": {
+      "title": "The Toolmaker's Test",
+      "intro": "“You want an axe of mine? My axes fell trees and split boulders — I don't hand them to fools. Answer me this.”",
+      "grants": "stone_axe",
+      "passScore": 3,
+      "rewardText": "“Ha! You know stone from bone. Take this — greenstone head, ash handle, lashed with sinew. Swing it well.” (Press X near cracked rock.)",
+      "questions": [
+        {
+          "q": "What does 'Neolithic' actually mean?",
+          "choices": ["New Stone (Age)", "Old Stone (Age)", "Age of Metal", "Age of Hunters"],
+          "answer": 0,
+          "explain": "From Greek: neo (new) + lithos (stone). Neolithic tools were ground and polished smooth — sharper and stronger than the chipped tools of the Old Stone Age (Paleolithic).",
+          "difficulty": 1
+        },
+        {
+          "q": "How did Neolithic toolmakers improve on older stone tools?",
+          "choices": [
+            "They made tools from iron instead",
+            "They ground and polished stone to a hard, sharp edge",
+            "They stopped using handles",
+            "They only used wood"
+          ],
+          "answer": 1,
+          "explain": "Grinding and polishing (instead of just chipping flakes off) made axes that could actually fell trees — which is how farmers cleared land for fields.",
+          "difficulty": 2
+        },
+        {
+          "q": "Pottery was a huge Neolithic invention. What problem did it solve?",
+          "choices": [
+            "It made houses waterproof",
+            "It let people store grain and liquids safely, and cook food in new ways",
+            "It was used as money",
+            "It made better weapons"
+          ],
+          "answer": 1,
+          "explain": "Sealed clay pots kept stored grain dry and safe from mice and insects — essential once villages depended on stored harvests.",
+          "difficulty": 2
+        },
+        {
+          "q": "Çatalhöyük, one of the world's oldest known towns, is famous for houses that…",
+          "choices": [
+            "were built in tall towers",
+            "had no doors at ground level — people entered through the roof",
+            "were carved from ice",
+            "floated on a lake"
+          ],
+          "answer": 1,
+          "explain": "At Çatalhöyük (in modern Turkey, ~7000 BCE) houses were packed wall-to-wall with entrances through the roof — people walked across the rooftops like streets!",
+          "difficulty": 3
+        }
+      ]
+    },
+    "interpret": {
+      "title": "Reading the Elder's Map",
+      "intro": "The assembled hide shows the valley, the twin peaks, and marks along the river.",
+      "passScore": 1,
+      "questions": [
+        {
+          "q": "The map shows two triangle peaks, then a circle of stones, then an X past the river bend. The portal stone stands where the river can be crossed. Where should you cross?",
+          "choices": [
+            "At the X, past the bend, beyond the circle of standing stones",
+            "On top of the twin peaks",
+            "At the start of the river",
+            "The map shows no crossing"
+          ],
+          "answer": 0,
+          "explain": "Maps are read as a journey: landmarks in order — peaks, then the stone circle, then the crossing at the X. Early peoples navigated exactly this way, by sequences of landmarks.",
+          "difficulty": 2
+        }
+      ]
+    }
+  },
+  "map": {
+    "title": "The Elder's Hide Map",
+    "pieces": [
+      "Twin peaks above the valley",
+      "A circle of standing stones",
+      "An X where the river bends"
+    ],
+    "revealText": "The three hide pieces join into one drawing: from the twin peaks, past the circle of standing stones, the trail runs to an X at the river bend — the ford where the portal stone waits. The seasons of this valley have taught you all they can."
+  }
+}

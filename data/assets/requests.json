@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "requests": [
+    {
+      "id": "req-example-1",
+      "assetId": "neolithic.standing-stone",
+      "kind": "decor",
+      "era": "neolithic",
+      "size": [
+        64,
+        96
+      ],
+      "desc": "A single weathered standing stone (menhir) with faint carved spiral marks, moss at the base.",
+      "status": "done",
+      "createdAt": "2026-07-03T00:00:00Z"
+    },
+    {
+      "id": "req-example-2",
+      "assetId": "sumer.pot-stack",
+      "kind": "decor",
+      "era": "sumer",
+      "size": [
+        64,
+        64
+      ],
+      "desc": "A stack of round clay storage pots tied with rope netting, one tipped on its side.",
+      "status": "done",
+      "createdAt": "2026-07-03T00:00:00Z"
+    }
+  ]
+}

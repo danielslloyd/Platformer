@@ -1,0 +1,62 @@
+/* Shared styles for the game and editor UI. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #14101c; color: #e8e2d4;
+  font-family: system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+.center-stage { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; gap: 10px; }
+canvas#game { image-rendering: pixelated; max-width: 100vw; max-height: 82vh; border: 3px solid #3a2f4a; border-radius: 6px; background: #000; }
+.hint-bar { font-size: 13px; color: #9a90a8; text-align: center; }
+.hint-bar kbd { background: #2a2338; border: 1px solid #4a3f5e; border-radius: 4px; padding: 1px 6px; font-family: inherit; }
+.fatal { position: fixed; inset: 20% 15%; background: #3a1520; border: 2px solid #a33; border-radius: 8px; padding: 24px; font-size: 15px; z-index: 99; }
+
+/* ---- overlays (quiz / dialog / assembly) ---- */
+#ui-overlay .ui-backdrop {
+  position: fixed; inset: 0; background: rgba(10, 6, 18, 0.72);
+  display: flex; align-items: center; justify-content: center; z-index: 50;
+}
+.ui-panel {
+  background: #241c33; border: 2px solid #5a4a78; border-radius: 10px;
+  padding: 22px 26px; width: min(620px, 92vw); max-height: 86vh; overflow-y: auto;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+}
+.ui-name { color: #ffd25e; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+.ui-title { font-size: 20px; font-weight: 700; margin-bottom: 10px; }
+.ui-text { font-size: 15px; line-height: 1.55; color: #d8d0e4; }
+.ui-sub { font-size: 13px; color: #9a90a8; margin-top: 8px; }
+.ui-actions { margin-top: 16px; display: flex; gap: 10px; justify-content: flex-end; }
+.ui-btn {
+  background: #6a4fa3; color: #fff; border: 0; border-radius: 6px;
+  padding: 9px 20px; font-size: 15px; font-weight: 600; cursor: pointer;
+}
+.ui-btn:hover { background: #7d61b8; }
+.ui-btn:disabled { opacity: 0.4; cursor: default; }
+.ui-btn.ghost { background: transparent; border: 1px solid #5a4a78; color: #b8aed0; }
+.ui-choices { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.ui-choice {
+  text-align: left; background: #2f2544; color: #e8e2d4; border: 1px solid #4a3d63;
+  border-radius: 6px; padding: 10px 14px; font-size: 15px; cursor: pointer;
+}
+.ui-choice:hover:not(:disabled) { background: #3a2e54; }
+.ui-choice.correct { background: #234a2c; border-color: #4a9a5c; }
+.ui-choice.wrong { background: #4a2330; border-color: #a34a5c; }
+.ui-explain { margin-top: 12px; padding: 12px 14px; border-radius: 6px; font-size: 14px; line-height: 1.5; }
+.ui-explain.good { background: #1e3a26; border: 1px solid #3a7a4c; }
+.ui-explain.bad { background: #3a1e26; border: 1px solid #7a3a4c; }
+
+/* assembly puzzle */
+.ui-slots, .ui-pieces { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.ui-slot { width: 132px; min-height: 150px; border: 2px dashed #5a4a78; border-radius: 6px; display: flex; flex-direction: column; align-items: center; padding: 4px; }
+.ui-piece { background: #2f2544; border: 1px solid #4a3d63; border-radius: 6px; padding: 6px; cursor: pointer; }
+.ui-piece:hover { background: #3a2e54; }
+.piece-label { font-size: 11px; color: #b8aed0; max-width: 122px; text-align: center; margin-top: 4px; }
+
+/* toasts */
+.ui-toast {
+  position: fixed; left: 50%; bottom: 8vh; transform: translate(-50%, 30px);
+  background: #241c33ee; border: 1px solid #5a4a78; border-radius: 8px;
+  padding: 12px 20px; font-size: 15px; z-index: 60; opacity: 0;
+  transition: all 0.35s ease; max-width: 80vw; text-align: center; pointer-events: none;
+}
+.ui-toast.show { opacity: 1; transform: translate(-50%, 0); }

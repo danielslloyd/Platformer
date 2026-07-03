@@ -1,0 +1,144 @@
+{
+  "era": "sumer",
+  "quizzes": {
+    "scribe": {
+      "title": "The Scribe's Examination",
+      "intro": "“You wish to climb to the rooftops of Uruk? The temple stairs are for those with learning. In the tablet-house we say: a scribe's hand rules the city. Prove your mind is quick.”",
+      "grants": "double_jump",
+      "passScore": 3,
+      "rewardText": "“Well answered! I will teach you the runner's trick we use on the ziggurat stairs — a second push off the very air. The rooftops are yours.” (Jump again in mid-air.)",
+      "questions": [
+        {
+          "q": "Sumer, in Mesopotamia, sat between which two rivers?",
+          "choices": ["The Nile and the Jordan", "The Tigris and the Euphrates", "The Indus and the Ganges", "The Danube and the Rhine"],
+          "answer": 1,
+          "explain": "'Mesopotamia' is Greek for 'between the rivers' — the Tigris and Euphrates, whose floods left rich soil for farming (in modern Iraq).",
+          "difficulty": 1
+        },
+        {
+          "q": "What is cuneiform?",
+          "choices": [
+            "A Sumerian board game",
+            "The world's earliest known writing, pressed into clay with a reed stylus",
+            "A type of temple",
+            "A trade route to India"
+          ],
+          "answer": 1,
+          "explain": "Cuneiform means 'wedge-shaped'. Scribes pressed a cut reed into wet clay tablets. It began around 3200 BCE — mostly to record grain, sheep, and taxes!",
+          "difficulty": 1
+        },
+        {
+          "q": "What was a ziggurat?",
+          "choices": [
+            "A stepped temple tower at the heart of the city",
+            "A royal tomb hidden underground",
+            "A defensive catapult",
+            "A grain barge"
+          ],
+          "answer": 0,
+          "explain": "Ziggurats were massive mud-brick platforms stacked like steps, with a shrine on top — the god's house, towering over the flat river plain.",
+          "difficulty": 2
+        },
+        {
+          "q": "Why did writing first develop in Sumer, according to most historians?",
+          "choices": [
+            "To write poetry for kings",
+            "To keep records of goods, trade, and taxes in growing cities",
+            "To send letters to Egypt",
+            "To label maps"
+          ],
+          "answer": 1,
+          "explain": "The oldest tablets are accounting records. When thousands of people share granaries and temples, memory isn't enough — you need receipts! Stories like Gilgamesh came later.",
+          "difficulty": 3
+        },
+        {
+          "q": "The Epic of Gilgamesh, one of the oldest stories ever written, is about a king of which city?",
+          "choices": ["Babylon", "Ur", "Uruk", "Nineveh"],
+          "answer": 2,
+          "explain": "Gilgamesh was a legendary king of Uruk — the very city you're standing in, one of the world's first true cities.",
+          "difficulty": 3
+        }
+      ]
+    },
+    "merchant": {
+      "title": "The Merchant's Bargain",
+      "intro": "“Ah, a traveler with quick feet! My cart-runners dash the length of the bazaar without spilling a jar. Answer well and I'll teach you how — knowledge is the one good I give away free.”",
+      "grants": "cart_dash",
+      "passScore": 3,
+      "rewardText": "“Sold! Lean forward, push off hard, let the weight carry you — the cart-runner's dash. Mind the stalls… or don't.” (Press C to dash; it smashes weak crates.)",
+      "questions": [
+        {
+          "q": "The wheel was one of Sumer's great inventions. What were wheels probably FIRST used for?",
+          "choices": ["War chariots", "Potter's wheels for shaping clay", "Water mills", "Children's toys"],
+          "answer": 1,
+          "explain": "Potter's wheels appear before wheeled vehicles in the record — spinning clay came first, then someone turned the idea on its side to roll a cart.",
+          "difficulty": 2
+        },
+        {
+          "q": "Sumer had little stone, wood, or metal. How did its cities get them?",
+          "choices": [
+            "They conquered every neighbor who had them",
+            "They traded surplus grain, wool, and cloth for materials from distant lands",
+            "They did without",
+            "They mined them from under the desert"
+          ],
+          "answer": 1,
+          "explain": "River-plain farming made huge food surpluses. Merchants traded grain and textiles up the rivers and across the Gulf for timber, copper, and stone — some from as far as the Indus Valley.",
+          "difficulty": 2
+        },
+        {
+          "q": "Before coins existed, how did Mesopotamians usually pay for things?",
+          "choices": [
+            "With measured amounts of silver or barley",
+            "With paper money",
+            "With seashells only",
+            "Everything was free"
+          ],
+          "answer": 0,
+          "explain": "Payments were weighed in silver or measured in barley — clay tablets record prices, wages, and even loans with interest. Coins weren't invented until ~600 BCE in Lydia.",
+          "difficulty": 3
+        },
+        {
+          "q": "What does a cylinder seal do?",
+          "choices": [
+            "Seals jars so beer doesn't spill",
+            "Rolls a unique picture into clay — an ancient signature for contracts and goods",
+            "Sharpens reed pens",
+            "Measures barley"
+          ],
+          "answer": 1,
+          "explain": "Every merchant and official carried a carved stone cylinder. Rolled over wet clay, it left their personal scene — proof of who sealed the deal.",
+          "difficulty": 3
+        }
+      ]
+    },
+    "interpret": {
+      "title": "Reading the Trade Map",
+      "intro": "The clay pieces join into a merchant's route map, stamped with cylinder-seal marks.",
+      "passScore": 1,
+      "questions": [
+        {
+          "q": "The map shows: a ziggurat, then the river, then a boat sign, then crossed lines at the city gate. Merchants read it as a route. Where does the route END?",
+          "choices": [
+            "At the ziggurat where it starts",
+            "In the middle of the river",
+            "At the crossed-lines mark by the city gate — the caravan meeting point",
+            "Nowhere; it's just decoration"
+          ],
+          "answer": 2,
+          "explain": "Like a trade itinerary, the symbols run in order: temple district → river crossing by boat → the caravan ground at the gate. The portal stands where journeys begin and end.",
+          "difficulty": 2
+        }
+      ]
+    }
+  },
+  "map": {
+    "title": "The Merchant's Route Tablet",
+    "pieces": [
+      "A ziggurat by the canal",
+      "A boat crossing the river",
+      "Crossed lines at the city gate"
+    ],
+    "revealText": "Fitted together, the clay tablet shows a merchant's route: from the ziggurat quarter, across the river by boat, to the caravan grounds at the great gate — where the time portal glimmers atop the ziggurat's crown."
+  }
+}

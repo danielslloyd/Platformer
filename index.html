@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Chronicles of the First Cities</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<style>
+  .menu { max-width: 720px; margin: 0 auto; padding: 8vh 24px; }
+  h1 { font-size: 34px; margin-bottom: 4px; }
+  .tagline { color: #9a90a8; margin-bottom: 36px; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { background: #241c33; border: 2px solid #4a3d63; border-radius: 10px; padding: 22px; text-decoration: none; color: inherit; display: block; }
+  .card:hover { border-color: #7d61b8; }
+  .card h2 { margin: 0 0 8px; font-size: 20px; }
+  .card p { margin: 0; font-size: 14px; color: #b8aed0; line-height: 1.5; }
+  .eras { margin-top: 40px; }
+  .era-row { display: flex; align-items: baseline; gap: 12px; padding: 8px 0; border-bottom: 1px solid #2f2544; font-size: 15px; }
+  .era-row .years { color: #9a90a8; font-size: 13px; margin-left: auto; }
+  .era-row.locked { opacity: 0.45; }
+  .reset { margin-top: 30px; font-size: 13px; }
+  .reset button { background: none; border: 1px solid #5a4a78; color: #b8aed0; border-radius: 6px; padding: 6px 14px; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="menu">
+  <h1>Chronicles of the First Cities</h1>
+  <div class="tagline">An educational time-travel platformer — earn your abilities by learning history.</div>
+  <div class="cards">
+    <a class="card" href="game.html">
+      <h2>▶ Play</h2>
+      <p>Run, climb, and quiz your way from a Neolithic valley to the rooftops of Sumer. Find map fragments, piece them together, and open the time portal.</p>
+    </a>
+    <a class="card" href="editor.html">
+      <h2>✎ Level Editor</h2>
+      <p>Paint tiles, place NPCs and quizzes, manage assets, and queue AI art generation requests. Playtest with one click.</p>
+    </a>
+  </div>
+  <div class="eras">
+    <div class="era-row"><b>1. The Neolithic</b> — Valley of the First Farmers <span class="years">c. 10,000–4000 BCE</span></div>
+    <div class="era-row"><b>2. Sumer</b> — The Bazaar of Uruk <span class="years">c. 4000–2000 BCE</span></div>
+    <div class="era-row locked"><b>3. Ancient Egypt</b> — coming soon (build it in the editor!) <span class="years">c. 3100–1070 BCE</span></div>
+    <div class="era-row locked"><b>4. The Hittites</b> — coming soon <span class="years">c. 1650–1180 BCE</span></div>
+  </div>
+  <div class="reset"><button onclick="localStorage.removeItem('platformer.progress'); this.textContent='Progress cleared!'">Reset progress</button></div>
+</div>
+</body>
+</html>

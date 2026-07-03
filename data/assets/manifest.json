@@ -1,0 +1,623 @@
+{
+  "version": 1,
+  "styleGuide": "data/assets/styleguide.json",
+  "assets": [
+    {
+      "id": "fragment",
+      "kind": "sprite",
+      "era": "common",
+      "size": [
+        24,
+        24
+      ],
+      "tags": [
+        "collectible"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "fragment"
+      },
+      "desc": "Torn map fragment, glowing pickup"
+    },
+    {
+      "id": "portal",
+      "kind": "sprite",
+      "era": "common",
+      "size": [
+        64,
+        96
+      ],
+      "tags": [
+        "objective"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "portal"
+      },
+      "desc": "Swirling violet time portal, standing-stone frame"
+    },
+    {
+      "id": "checkpoint",
+      "kind": "sprite",
+      "era": "common",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "marker"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "checkpoint"
+      },
+      "desc": "Small banner on a wooden pole"
+    },
+    {
+      "id": "icon.rope",
+      "kind": "icon",
+      "era": "common",
+      "size": [
+        24,
+        24
+      ],
+      "tags": [
+        "ui"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "icon.rope"
+      },
+      "desc": "Coiled rope ability icon"
+    },
+    {
+      "id": "icon.axe",
+      "kind": "icon",
+      "era": "common",
+      "size": [
+        24,
+        24
+      ],
+      "tags": [
+        "ui"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "icon.axe"
+      },
+      "desc": "Stone axe ability icon"
+    },
+    {
+      "id": "icon.wings",
+      "kind": "icon",
+      "era": "common",
+      "size": [
+        24,
+        24
+      ],
+      "tags": [
+        "ui"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "icon.wings"
+      },
+      "desc": "Small wings double-jump icon"
+    },
+    {
+      "id": "icon.dash",
+      "kind": "icon",
+      "era": "common",
+      "size": [
+        24,
+        24
+      ],
+      "tags": [
+        "ui"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "icon.dash"
+      },
+      "desc": "Speed arrows dash icon"
+    },
+    {
+      "id": "neolithic.sky",
+      "kind": "parallax",
+      "era": "neolithic",
+      "size": [
+        512,
+        540
+      ],
+      "tags": [
+        "background"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.sky"
+      },
+      "desc": "Dusk gradient sky, deep blue to warm amber horizon"
+    },
+    {
+      "id": "neolithic.hills",
+      "kind": "parallax",
+      "era": "neolithic",
+      "size": [
+        512,
+        300
+      ],
+      "tags": [
+        "background"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.hills"
+      },
+      "desc": "Rolling forested hill silhouettes, two depth bands"
+    },
+    {
+      "id": "neolithic.ground",
+      "kind": "tile",
+      "era": "neolithic",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "terrain",
+        "solid"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.ground"
+      },
+      "desc": "Packed earth with grass top"
+    },
+    {
+      "id": "neolithic.dirt",
+      "kind": "tile",
+      "era": "neolithic",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "terrain",
+        "solid"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.dirt"
+      },
+      "desc": "Deep earth fill tile"
+    },
+    {
+      "id": "neolithic.rock",
+      "kind": "tile",
+      "era": "neolithic",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "terrain",
+        "solid"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.rock"
+      },
+      "desc": "Grey cliff stone block"
+    },
+    {
+      "id": "neolithic.wood",
+      "kind": "tile",
+      "era": "neolithic",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "platform"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.wood"
+      },
+      "desc": "Lashed log platform, one-way"
+    },
+    {
+      "id": "neolithic.ladder",
+      "kind": "tile",
+      "era": "neolithic",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "climb"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.ladder"
+      },
+      "desc": "Wooden ladder"
+    },
+    {
+      "id": "neolithic.rope",
+      "kind": "tile",
+      "era": "neolithic",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "climb"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.rope"
+      },
+      "desc": "Braided climbing rope"
+    },
+    {
+      "id": "neolithic.stakes",
+      "kind": "tile",
+      "era": "neolithic",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "hazard"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.stakes"
+      },
+      "desc": "Sharpened wooden stakes in a pit"
+    },
+    {
+      "id": "neolithic.boulder",
+      "kind": "tile",
+      "era": "neolithic",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "breakable"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.boulder"
+      },
+      "desc": "Cracked boulder, breakable with axe"
+    },
+    {
+      "id": "neolithic.hut",
+      "kind": "decor",
+      "era": "neolithic",
+      "size": [
+        96,
+        96
+      ],
+      "tags": [
+        "building"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.hut"
+      },
+      "desc": "Thatched conical hut"
+    },
+    {
+      "id": "neolithic.campfire",
+      "kind": "decor",
+      "era": "neolithic",
+      "size": [
+        48,
+        48
+      ],
+      "tags": [
+        "prop"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.campfire"
+      },
+      "desc": "Small campfire with flame"
+    },
+    {
+      "id": "neolithic.elder",
+      "kind": "npc",
+      "era": "neolithic",
+      "size": [
+        32,
+        48
+      ],
+      "tags": [
+        "character"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.elder"
+      },
+      "desc": "Village elder in pale hide robe"
+    },
+    {
+      "id": "neolithic.toolmaker",
+      "kind": "npc",
+      "era": "neolithic",
+      "size": [
+        32,
+        48
+      ],
+      "tags": [
+        "character"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "neolithic.toolmaker"
+      },
+      "desc": "Toolmaker in dark leather apron"
+    },
+    {
+      "id": "sumer.sky",
+      "kind": "parallax",
+      "era": "sumer",
+      "size": [
+        512,
+        540
+      ],
+      "tags": [
+        "background"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.sky"
+      },
+      "desc": "Hazy daytime sky over the river plain"
+    },
+    {
+      "id": "sumer.skyline",
+      "kind": "parallax",
+      "era": "sumer",
+      "size": [
+        680,
+        300
+      ],
+      "tags": [
+        "background"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.skyline"
+      },
+      "desc": "Ziggurat and tower silhouettes in warm mud-brick tones"
+    },
+    {
+      "id": "sumer.street",
+      "kind": "tile",
+      "era": "sumer",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "terrain",
+        "solid"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.street"
+      },
+      "desc": "Packed clay street with paving marks"
+    },
+    {
+      "id": "sumer.brick",
+      "kind": "tile",
+      "era": "sumer",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "terrain",
+        "solid"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.brick"
+      },
+      "desc": "Sun-dried mud-brick wall"
+    },
+    {
+      "id": "sumer.awning",
+      "kind": "tile",
+      "era": "sumer",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "platform"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.awning"
+      },
+      "desc": "Striped market awning, one-way platform"
+    },
+    {
+      "id": "sumer.ladder",
+      "kind": "tile",
+      "era": "sumer",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "climb"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.ladder"
+      },
+      "desc": "Reed ladder"
+    },
+    {
+      "id": "sumer.rope",
+      "kind": "tile",
+      "era": "sumer",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "climb"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.rope"
+      },
+      "desc": "Hanging rope"
+    },
+    {
+      "id": "sumer.firepot",
+      "kind": "tile",
+      "era": "sumer",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "hazard"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.firepot"
+      },
+      "desc": "Clay brazier with open flame"
+    },
+    {
+      "id": "sumer.crate",
+      "kind": "tile",
+      "era": "sumer",
+      "size": [
+        32,
+        32
+      ],
+      "tags": [
+        "breakable"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.crate"
+      },
+      "desc": "Weak wooden crate, smashable"
+    },
+    {
+      "id": "sumer.stall",
+      "kind": "decor",
+      "era": "sumer",
+      "size": [
+        96,
+        80
+      ],
+      "tags": [
+        "building"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.stall"
+      },
+      "desc": "Market stall with striped canopy and goods"
+    },
+    {
+      "id": "sumer.palm",
+      "kind": "decor",
+      "era": "sumer",
+      "size": [
+        80,
+        112
+      ],
+      "tags": [
+        "plant"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.palm"
+      },
+      "desc": "Date palm"
+    },
+    {
+      "id": "sumer.scribe",
+      "kind": "npc",
+      "era": "sumer",
+      "size": [
+        32,
+        48
+      ],
+      "tags": [
+        "character"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.scribe"
+      },
+      "desc": "Temple scribe in cream robe with teal sash"
+    },
+    {
+      "id": "sumer.merchant",
+      "kind": "npc",
+      "era": "sumer",
+      "size": [
+        32,
+        48
+      ],
+      "tags": [
+        "character"
+      ],
+      "source": {
+        "type": "procedural",
+        "key": "sumer.merchant"
+      },
+      "desc": "Bazaar merchant in red robe"
+    },
+    {
+      "id": "neolithic.standing-stone",
+      "kind": "decor",
+      "era": "neolithic",
+      "size": [
+        64,
+        96
+      ],
+      "tags": [
+        "generated"
+      ],
+      "desc": "A single weathered standing stone (menhir) with faint carved spiral marks, moss at the base.",
+      "source": {
+        "type": "image",
+        "src": "data/assets/generated/neolithic-standing-stone.png"
+      }
+    },
+    {
+      "id": "sumer.pot-stack",
+      "kind": "decor",
+      "era": "sumer",
+      "size": [
+        64,
+        64
+      ],
+      "tags": [
+        "generated"
+      ],
+      "desc": "A stack of round clay storage pots tied with rope netting, one tipped on its side.",
+      "source": {
+        "type": "image",
+        "src": "data/assets/generated/sumer-pot-stack.png"
+      }
+    }
+  ]
+}

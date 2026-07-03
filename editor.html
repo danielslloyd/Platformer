@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Level Editor — Chronicles of the First Cities</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<style>
+  body { display: flex; height: 100vh; overflow: hidden; }
+  #sidebar { width: 320px; min-width: 320px; background: #1c1628; border-right: 2px solid #3a2f4a; display: flex; flex-direction: column; }
+  #tabs { display: flex; }
+  #tabs button { flex: 1; background: #241c33; color: #9a90a8; border: 0; border-bottom: 2px solid #3a2f4a; padding: 10px 4px; font-size: 13px; font-weight: 600; cursor: pointer; }
+  #tabs button.active { color: #ffd25e; border-bottom-color: #ffd25e; background: #1c1628; }
+  .tabbody { flex: 1; overflow-y: auto; padding: 12px; display: none; }
+  .tabbody.active { display: block; }
+  fieldset { border: 1px solid #3a2f4a; border-radius: 6px; margin: 0 0 12px; padding: 8px 10px; }
+  legend { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #9a90a8; padding: 0 4px; }
+  .btnrow { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ebtn { background: #2f2544; color: #e8e2d4; border: 1px solid #4a3d63; border-radius: 5px; padding: 6px 10px; font-size: 12px; cursor: pointer; }
+  .ebtn:hover { background: #3a2e54; }
+  .ebtn.primary { background: #6a4fa3; border-color: #6a4fa3; }
+  .ebtn.active { outline: 2px solid #ffd25e; }
+  .ebtn.danger { border-color: #8f3a4c; color: #f0a0b0; }
+  label.field { display: block; font-size: 12px; color: #b8aed0; margin: 6px 0 2px; }
+  input[type=text], input[type=number], select, textarea {
+    width: 100%; background: #14101c; color: #e8e2d4; border: 1px solid #4a3d63; border-radius: 4px; padding: 5px 8px; font-size: 13px;
+  }
+  textarea { resize: vertical; font-family: inherit; }
+  #tilePalette, #assetGrid { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tile-swatch { width: 44px; height: 44px; border: 2px solid #4a3d63; border-radius: 4px; background: #0d0a14 center/cover; cursor: pointer; position: relative; image-rendering: pixelated; display:flex; align-items:flex-end; }
+  .tile-swatch.sel { border-color: #ffd25e; }
+  .tile-swatch .kind { font-size: 8px; background: rgba(0,0,0,0.7); width: 100%; text-align: center; color: #b8aed0; }
+  .asset-card { width: 92px; border: 1px solid #3a2f4a; border-radius: 6px; padding: 6px; cursor: pointer; background: #241c33; }
+  .asset-card.sel { border-color: #ffd25e; }
+  .asset-card canvas { width: 100%; height: 56px; object-fit: contain; image-rendering: pixelated; background: repeating-conic-gradient(#1a1424 0 25%, #221a30 0 50%) 0 0/12px 12px; border-radius: 3px; }
+  .asset-card .nm { font-size: 10px; color: #b8aed0; word-break: break-all; margin-top: 3px; }
+  .asset-card .ov { font-size: 9px; color: #ffd25e; }
+  #main { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+  #toolbar { background: #1c1628; border-bottom: 2px solid #3a2f4a; padding: 6px 10px; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  #canvasWrap { flex: 1; overflow: hidden; position: relative; background: #0d0a14; }
+  canvas#ed { position: absolute; inset: 0; }
+  #status { background: #1c1628; border-top: 1px solid #3a2f4a; padding: 4px 10px; font-size: 12px; color: #9a90a8; display: flex; gap: 18px; }
+  .sep { width: 1px; align-self: stretch; background: #3a2f4a; margin: 0 4px; }
+  .queue-item { border: 1px solid #3a2f4a; border-radius: 6px; padding: 8px; margin-bottom: 8px; font-size: 12px; }
+  .queue-item .qi-id { color: #ffd25e; font-weight: 600; }
+  .mono { font-family: ui-monospace, monospace; font-size: 11px; color: #b8aed0; white-space: pre-wrap; background: #14101c; border-radius: 4px; padding: 8px; max-height: 180px; overflow-y: auto; }
+  .note { font-size: 11px; color: #9a90a8; line-height: 1.5; margin-top: 6px; }
+  a { color: #b8aed0; }
+</style>
+</head>
+<body>
+<div id="sidebar">
+  <div id="tabs">
+    <button data-tab="level" class="active">Level</button>
+    <button data-tab="assets">Assets</button>
+    <button data-tab="gen">Generate</button>
+  </div>
+  <div class="tabbody active" data-tab="level" id="tab-level"></div>
+  <div class="tabbody" data-tab="assets" id="tab-assets"></div>
+  <div class="tabbody" data-tab="gen" id="tab-gen"></div>
+</div>
+<div id="main">
+  <div id="toolbar"></div>
+  <div id="canvasWrap"><canvas id="ed"></canvas></div>
+  <div id="status"></div>
+</div>
+<div id="ui-overlay"></div>
+<script type="module" src="src/editor/editor.js"></script>
+</body>
+</html>
